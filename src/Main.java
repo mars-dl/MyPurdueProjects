@@ -2,15 +2,15 @@ void main() {
 
     //prints a simple menu for the user to navigate
     IO.println("Hello, and welcome to a repository of some of the projects I have created!");
-    IO.println("Select action:\n1 - See Programs\n2 - Quit");
+    IO.println("Select action:\n1 - See Programs\n2 - See Read-Only Programs\n3 - Quit");
 
     //gets the action
     int action = integerInput();
-    action = validateInput(action, 1, 2);
+    action = validateInput(action, 1, 3);
 
 
     //keeps the program running unless the user wants to quit
-    while(action != 2) {
+    while(action != 3) {
         //view programs that the user can run and interact with
         int choice = -1;
         while (action == 1 && choice != 7) {
