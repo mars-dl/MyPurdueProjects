@@ -21,7 +21,8 @@ void main() {
                     "\n4 - Vet Database (Not Interactive)" +
                     "\n5 - Echo Server (Will end current session)" +
                     "\n6 - Basic Paint" +
-                    "\n7 - Return to Menu");
+                    "\n7 - Return to Menu" +
+                    "\n8 - Launch GUI Mode");
             choice = integerInput();
             choice = validateInput(choice, 1, 8);
             //space for readability
@@ -67,9 +68,12 @@ void main() {
                     IO.println("Uh oh! Something went wrong. Sorry about that.");
                 }
             } else if (choice == 8) {
-                return;
+                IO.println("A separate window should now open with GUI modes of some of the programs." +
+                        "\nIf you choose to do this, the program must be manually exited with Ctrl + C");
+                StartGUI.main();
             }
         }
+
         //new iteration
         IO.println("\nSelect action:\n1 - See Programs\n2 - Quit");
         action = integerInput();
