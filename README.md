@@ -5,7 +5,7 @@ A repository of some of the coding projects and assignments I've created that I 
 As part of Purdue's CS180, I have completed several programs for assignments that I don't want lost once I complete the class and maybe lose access to the LMS that is used in that class. So, I decided to create this project to keep track of them and make them easier to revisit in the future. The aim was NOT to correct any of the bugs within them, instead, they are presented as-is, and virtually untouched.
 
 ### How It Works
-This is essentially a program that makes it easier for the user to call the main() methods of other java files. Main.java exists for this purpose, while most other functionalities are contained within other files. For the most part, their names are self-describing.
+This is essentially a program that makes it easier for the user to call the main() methods of other java files. Main.java exists for this purpose, while most other functionalities are contained within other files. For the most part, their names are self-describing. Main can also print the contents of .txt files in the resources directory.
 
 Main, VetDatabaseRunner, EchoServerRunner, EchoServerClient, StartGUI, and all files within GUIClasses are the only java files that were written specifically for this project.
 
@@ -18,13 +18,14 @@ VetDatabaseRunner runs a demonstration of the VetDatabase package, while EchoSer
 StartGUI.java provides functionality outside the terminal and command line using Java swing.
 
 Program diagram:
-![ProgramFlowchart.png](resources/ProgramFlowchart.png)
+![ProgramFlowchart.png](src/resources/ProgramFlowchart.png)
 
 ### Tech Stack
 - JDK for Java
 - Java as primary language
 - Bash for compile and run scripts
 - java.net for sockets and serverSockets
+- java.io for printing and reading files and streams
 - javax.swing for GUI
 - java.awt for GUI events
 - No data storage
@@ -40,7 +41,7 @@ Required: Git, Java Development Kit, and ability to run bash scripts in terminal
 -[x] Add two projects
 -[x] Add more projects
 -[x] Add functionality not through the command line
--[ ] Add ability to print files line-by-line, independent of file path
+-[x] Add ability to print files line-by-line, independent of file path
 
 ### Demo
 link
