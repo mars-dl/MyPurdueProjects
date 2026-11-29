@@ -7,10 +7,15 @@ As part of Purdue's CS180, I have completed several programs for assignments tha
 ### How It Works
 This is essentially a program that makes it easier for the user to call the main() methods of other java files. Main.java exists for this purpose, while most other functionalities are contained within other files. For the most part, their names are self-describing.
 
-Main, VetDatabaseRunner, EchoServerRunner, and EchoServerClient.java are the only java files that were written specifically for this project.
+Main, VetDatabaseRunner, EchoServerRunner, EchoServerClient, StartGUI, and all files within GUIClasses are the only java files that were written specifically for this project.
+
 run.sh is a script to compile and run all files, and runEchoClient.sh is similarly a script to compile and run EchoClient.java.
+
 BasicCalculator, PascalsPyramid, ConnectFour, and Paint.java are all interactive for the user, and operate with inputs from the command line besides Paint.java, which opens a new window.
-VetDatabaseRunner runs a demonstration of the VetDatabase package, while EchoServerRunner is also a demonstration of EchoServer.java
+
+VetDatabaseRunner runs a demonstration of the VetDatabase package, while EchoServerRunner is also a demonstration of EchoServer.java.
+
+StartGUI.java provides functionality outside the terminal and command line using Java swing.
 
 Program diagram:
 ![ProgramFlowchart.png](ProgramFlowchart.png)
@@ -29,12 +34,12 @@ Required: Git, Java Development Kit, and ability to run bash scripts in terminal
 1. Open the terminal and type "git clone https://github.com/mars-dl/MyPurdueProjects.git"
 2. Change directory to MyPurdueProjects/src
 3. Type in "bash run.sh"
-4. Follow menu directions and prompts, for the most part, these will be number inputs when navigating the menu
+4. Follow menu directions and prompts, for the most part, these will be number inputs when navigating the menu or the mouse when using GUIs
 
 ### Development Roadmap
 -[x] Add two projects
 -[x] Add more projects
--[ ] Add functionality not through the command line
+-[x] Add functionality not through the command line
 -[ ] Add ability to print files line-by-line, independent of file path
 
 ### Demo

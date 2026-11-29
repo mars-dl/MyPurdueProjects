@@ -8,21 +8,23 @@ void main() {
     int action = integerInput();
     action = validateInput(action, 1, 2);
 
+
     //keeps the program running unless the user wants to quit
     while(action != 2) {
         //view programs that the user can run and interact with
-        if (action == 1) {
-            IO.println("\nThese are programs that I created as part of my first semester at Purdue, and most are fully runnable." +
-                    "\nSelect program:" +
+        int choice = -1;
+        while (action == 1 && choice != 7) {
+            IO.println("\nSelect program:" +
                     "\n1 - Basic Calculator" +
                     "\n2 - Pascal's Pyramid" +
                     "\n3 - Connect Four" +
                     "\n4 - Vet Database (Not Interactive)" +
                     "\n5 - Echo Server (Will end current session)" +
                     "\n6 - Basic Paint" +
-                    "\n7 - Return to Menu");
-            int choice = integerInput();
-            choice = validateInput(choice, 1, 7);
+                    "\n7 - Return to Menu" +
+                    "\n8 - Launch GUI Mode");
+            choice = integerInput();
+            choice = validateInput(choice, 1, 8);
             //space for readability
             IO.println();
 
@@ -65,8 +67,13 @@ void main() {
                 } catch (Exception e) {
                     IO.println("Uh oh! Something went wrong. Sorry about that.");
                 }
+            } else if (choice == 8) {
+                IO.println("A separate window should now open with GUI modes of some of the programs." +
+                        "\nIf you choose to do this, the program must be manually exited with Ctrl + C");
+                StartGUI.main();
             }
         }
+
         //new iteration
         IO.println("\nSelect action:\n1 - See Programs\n2 - Quit");
         action = integerInput();
