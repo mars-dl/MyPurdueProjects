@@ -8,11 +8,11 @@ void main() {
     int action = integerInput();
     action = validateInput(action, 1, 3);
 
-
     //keeps the program running unless the user wants to quit
     while(action != 3) {
         //view programs that the user can run and interact with
         int choice = -1;
+
         while (action == 1 && choice != 7) {
             IO.println("\nSelect program:" +
                     "\n1 - Basic Calculator" +
@@ -74,10 +74,50 @@ void main() {
             }
         }
 
+        while(action == 2 && choice != 4) {
+            IO.println("\nNote: These cannot be run since they are written in C++, only read." +
+                    "\nSelect program:\n1 - IssueFinder (504 Lines)\n2 - Array Assignment(287 Lines)" +
+                    "\n3 - Conditional Assignment (130 Lines)\n4 - Return to Menu");
+            choice = integerInput();
+            choice = validateInput(choice, 1, 4);
+            //space for readability
+            IO.println();
+
+            String line;
+            if (choice == 1) {
+                File file = new File("CAPSFinalProject.txt");
+                try(BufferedReader br = new BufferedReader(new FileReader(file.getAbsolutePath()))) {
+                    while((line = br.readLine()) != null) {
+                        IO.println(line);
+                    }
+                } catch (IOException e) {
+                    IO.println("Uh oh! Something went wrong. Sorry about that.");
+                }
+            } else if (choice == 2) {
+                File file = new File("CAPSArrayAssignment.txt");
+                try(BufferedReader br = new BufferedReader(new FileReader(file.getAbsolutePath()))) {
+                    while((line = br.readLine()) != null) {
+                        IO.println(line);
+                    }
+                } catch (IOException e) {
+                    IO.println("Uh oh! Something went wrong. Sorry about that.");
+                }
+            } else if (choice == 3) {
+                File file = new File("CAPSConditional.txt");
+                try(BufferedReader br = new BufferedReader(new FileReader(file.getAbsolutePath()))) {
+                    while((line = br.readLine()) != null) {
+                        IO.println(line);
+                    }
+                } catch (IOException e) {
+                    IO.println("Uh oh! Something went wrong. Sorry about that.");
+                }
+            }
+        }
+
         //new iteration
-        IO.println("\nSelect action:\n1 - See Programs\n2 - Quit");
+        IO.println("\nSelect action:\n1 - See Programs\n2 - See Read-Only Programs\n3 - Quit\n");
         action = integerInput();
-        action = validateInput(action, 1, 2);
+        action = validateInput(action, 1, 3);
     }
 
 }

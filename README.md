@@ -18,7 +18,7 @@ VetDatabaseRunner runs a demonstration of the VetDatabase package, while EchoSer
 StartGUI.java provides functionality outside the terminal and command line using Java swing.
 
 Program diagram:
-![ProgramFlowchart.png](ProgramFlowchart.png)
+![ProgramFlowchart.png](resources/ProgramFlowchart.png)
 
 ### Tech Stack
 - JDK for Java
